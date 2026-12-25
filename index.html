@@ -2,18 +2,39 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content" />
   <meta name="theme-color" content="#0F1419" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>bobo — Social Weightlifting, GPS Run Maps &amp; Pocket Gym Buddy</title>
   <style>
-    html, body, #bobo-root {
+    html, body {
       width: 100%;
       height: 100%;
+      height: 100dvh;
       margin: 0;
       padding: 0;
       overflow: hidden;
+      position: fixed;
+      inset: 0;
       background-color: #0A0E12;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    #bobo-root {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+    /* Prevent iOS Safari auto-zoom when Compose's hidden backing textarea receives focus */
+    textarea, input {
+      font-size: 16px !important;
     }
     #loading-shell {
       position: fixed;
