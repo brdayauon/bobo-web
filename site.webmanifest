@@ -1,0 +1,30 @@
+{
+  "name": "bobo — Social Fitness & GPS Tracker",
+  "short_name": "bobo",
+  "description": "Track weightlifting PRs, 3D muscle volume, live GPS runs, and daily macros with your crew.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0F1419",
+  "background_color": "#0A0E12",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
